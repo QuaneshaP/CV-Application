@@ -13,7 +13,8 @@
 }
 
 .header {
-    background-color: blue;
+    background-color: rgb(80, 80, 245);
+    margin: 0;
 }
 
 .Name {
@@ -44,4 +45,14 @@ h2 {
 .form {
     display: flex;
     flex-direction: column;
+}
+
+.success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section1 {
+    display: flex;
 }

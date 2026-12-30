@@ -54,9 +54,7 @@ export function Education({ info, setInfo, onSubmit }) {
                     <button onClick={onSubmit}>
                         Submit
                     </button>
-                    <button>
-                        Edit
-                    </button>
+
                 </section>
             </form>
         </>

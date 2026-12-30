@@ -1,6 +1,14 @@
 
 export function SuccessPage({ info }) {
     return (
-        <h1>{info.firstName}</h1>
+        <div className="success">
+            <div className="section1">
+                <h1>Hello, {info.firstName} {info.lastName}</h1>
+            </div>
+            <button >
+                Edit
+            </button>
+        </div>
+
     )
 }

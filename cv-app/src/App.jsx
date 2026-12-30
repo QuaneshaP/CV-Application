@@ -3,6 +3,7 @@ import './styles.css'
 import { Generalinfo } from './components/GeneralInfo'
 import { SuccessPage } from './components/success';
 import { Education } from './components/education';
+import { Experience } from './components/experience';
 
 
 function App() {
@@ -32,7 +33,13 @@ function App() {
           <Education
             info={info}
             setInfo={setInfo}
-            onSubmit={() => setSubmit(true)} />
+            onSubmit={() => setSubmit(true)}
+          />
+          <Experience
+            info={info}
+            setInfo={setInfo}
+            onSubmit={() => setSubmit(true)}
+          />
         </div>
       )}
     </>

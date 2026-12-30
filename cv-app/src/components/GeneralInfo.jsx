@@ -1,6 +1,6 @@
 import { useState } from "react";
 import '../styles.css'
-
+//Component for general infomation
 export function Generalinfo({ info, setInfo, onSubmit }) {
 
 
@@ -39,7 +39,7 @@ export function Generalinfo({ info, setInfo, onSubmit }) {
                             Last Name
                             <input
                                 type="text"
-                                name={info.lastName}
+                                name="lastName"
                                 value={info.lastName}
                                 placeholder="Last Name"
                                 onChange={handleChange}>
@@ -49,26 +49,26 @@ export function Generalinfo({ info, setInfo, onSubmit }) {
                             Email
                             <input
                                 type="email"
-                                name={info.email}
+                                name="email"
                                 value={info.email}
-                                placeholder="Email">
+                                placeholder="Email"
+                                onChange={handleChange}>
+
                             </input>
                         </label>
                         <label className="form">
                             Phone Number
                             <input
                                 type="number"
-                                name={info.phone}
+                                name="phone"
                                 value={info.phone}
-                                placeholder="Phone Number">
+                                placeholder="Phone Number"
+                                onChange={handleChange}>
                             </input>
                         </label>
                     </div>
                     <button onClick={onSubmit}>
                         Submit
-                    </button>
-                    <button>
-                        Edit
                     </button>
                 </section>
             </form>
