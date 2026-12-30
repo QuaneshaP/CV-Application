@@ -18,30 +18,48 @@ function App() {
 
   });
   const [submit, setSubmit] = useState(false);
+  const [edit, setEdit] = useState(false);
 
   return (
     <>
-      {submit ? (
-        <SuccessPage info={info} />
+      {submit && !edit ? (
+        <SuccessPage info={info}
+          onSubmit={() => {
+            setEdit(true);
+            setSubmit(false);
+          }} />
       ) : (
         <div>
           <Generalinfo
             info={info}
             setInfo={setInfo}
-            onSubmit={() => setSubmit(true)}
+            onSubmit={() => {
+              setSubmit(true);
+              setEdit(false);
+            }
+            }
           />
           <Education
             info={info}
             setInfo={setInfo}
-            onSubmit={() => setSubmit(true)}
+            onSubmit={() => {
+              setSubmit(true);
+              setEdit(false);
+            }}
           />
           <Experience
             info={info}
             setInfo={setInfo}
-            onSubmit={() => setSubmit(true)}
+            onSubmit={() => {
+              setSubmit(true);
+              setEdit(false);
+            }}
+
           />
         </div>
       )}
+
+
     </>
   );
 }
