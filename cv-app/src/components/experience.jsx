@@ -8,14 +8,7 @@ export function Experience({ info, setInfo, onSubmit }) {
             [e.target.name]: e.target.value
         });
     };
-    const handleDate = (e) => {
-        const { name, value } = e.target;
 
-        setInfo((prevInfo) => ({
-            ...prevInfo,
-            [name === "date-start" ? "dateStart" : dateEnd]: value
-        }))
-    }
 
     return (
         <div>
@@ -58,23 +51,23 @@ export function Experience({ info, setInfo, onSubmit }) {
                                 onChange={handleChange}>
                             </textarea>
                         </label>
-                        <div id="dates">
+                        <div className="dates">
                             <label className="form">
                                 Date Started
                                 <input
                                     type="date"
-                                    name="date-start"
+                                    name="dateStart"
                                     value={info.dateStart}
-                                    onChange={handleDate}>
+                                    onChange={handleChange}>
                                 </input>
                             </label>
                             <label className="form">
                                 Date Ended
                                 <input
                                     type="date"
-                                    name="date-end"
+                                    name="dateEnd"
                                     value={info.dateEnd}
-                                    onChange={handleDate}>
+                                    onChange={handleChange}>
                                 </input>
                             </label>
                         </div>

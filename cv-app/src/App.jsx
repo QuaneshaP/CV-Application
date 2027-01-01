@@ -14,7 +14,14 @@ function App() {
     phone: '',
     school: '',
     major: '',
-    date: '',
+    degree: '',
+    dateStartEdu: '',
+    dateEndEdu: '',
+    company: '',
+    position: '',
+    duties: '',
+    dateStart: '',
+    dateEnd: '',
 
   });
   const [submit, setSubmit] = useState(false);

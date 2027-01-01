@@ -9,6 +9,7 @@ export function Education({ info, setInfo, onSubmit }) {
         });
     };
 
+
     return (
         <>
             <form onSubmit={(e) => {
@@ -42,14 +43,43 @@ export function Education({ info, setInfo, onSubmit }) {
                             </input>
                         </label>
                         <label className="form">
-                            Date
-                            <input
-                                type="date"
-                                name="date"
-                                value={info.date}
-                                placeholder="Date of Attendance">
-                            </input>
+                            Degree Type
+                            <select style={{ width: '50%' }}
+                                name="degree"
+                                onChange={handleChange}
+                                value={info.degree}>
+                                <option value="Associate's">Associate's </option>
+                                <option value="Bachelor's">Bachelor's</option>
+                                <option value="Masters">Masters</option>
+                                <option value="Doctorate">Doctorate</option>
+
+                            </select>
                         </label>
+                        <div className="dates">
+                            <label className="form">
+                                Date Started
+                                <input
+                                    type="date"
+                                    name="dateStartEdu"
+                                    value={info.dateStartEdu}
+                                    onChange={handleChange}>
+                                </input>
+                            </label>
+                            <label className="form">
+                                Date Ended
+                                <input
+                                    type="date"
+                                    name="dateEndEdu"
+                                    value={info.dateEndEdu}
+                                    onChange={handleChange}>
+                                </input>
+                            </label>
+
+                        </div>
+
+
+
+
                     </div>
                     <button onClick={onSubmit}>
                         Submit

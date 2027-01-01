@@ -50,9 +50,12 @@ h2 {
 .success {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    width: 100%;
+    text-align: center;
 }
 
-.section1 {
+.education-header {
     display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
 }
